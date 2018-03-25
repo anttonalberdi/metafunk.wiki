@@ -1,1 +1,5 @@
-Most library building methods include a PCR step for attaching indices (individual sample identifiers) to the sequencing adapters. During that process, exact copies of the shotgun reads are created, artificially inflating the abundances of the reads. To overcome biasing effects of PCR copies or duplicates, identifying exact sequence copies and removing duplicated sequences is required.
+Most library building methods include a PCR step for attaching indices (individual sample identifiers) to the sequencing adapters. During that process, exact copies (clonal sequences) of the shotgun reads are created, artificially inflating the abundances of the reads. To overcome biasing effects of PCR copies or duplicates, identifying exact sequence copies and removing duplicated sequences is required.
+
+The relative proportion of duplicates depends on the number of PCR cycles employed to index the libraries. Samples with low DNA quantity usually require more PCR cycles, thus have higher clonality.
+
+MetaFunk incorporates a duplicate removal step in the beginning of the pipeline. When working with paired-end datasets, duplicate removal usually unpairs the paired reads, thus a re-pairing step -also included in MetaFunk- before mapping the reads to host or human genome, or performing assemblies is necessary.
