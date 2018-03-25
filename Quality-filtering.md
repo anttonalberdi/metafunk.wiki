@@ -1,0 +1,1 @@
+Text about quality filtering will be added soon.
